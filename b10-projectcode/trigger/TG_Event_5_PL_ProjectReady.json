@@ -1,0 +1,24 @@
+{
+	"name": "TG_Event_5_PL_ProjectReady",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Stopped",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "5_PL_Project_Ready",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/source-container/blobs/",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/802ef90a-ec01-4f2c-9b48-b3d2b9c3814b/resourceGroups/B10-RG-PC/providers/Microsoft.Storage/storageAccounts/b10datalakestorageact",
+			"events": [
+				"Microsoft.Storage.BlobCreated"
+			]
+		}
+	}
+}
