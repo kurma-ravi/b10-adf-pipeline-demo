@@ -1,0 +1,57 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "B10-ADF-PC"
+		},
+		"LS_AWS_S3_secretAccessKey": {
+			"value": ""
+		},
+		"LS_AzureDB_password": {
+			"value": ""
+		},
+		"LS_DL_accountKey": {
+			"value": ""
+		},
+		"LS_AWS_S3_properties_typeProperties_accessKeyId": {
+			"value": "AKIA36I7PG4KBEYWDSZF"
+		},
+		"LS_AzureDB_properties_typeProperties_server": {
+			"value": "sqldatabaseserversept.database.windows.net"
+		},
+		"LS_AzureDB_properties_typeProperties_database": {
+			"value": "azureSQLDB-CI"
+		},
+		"LS_AzureDB_properties_typeProperties_userName": {
+			"value": "adeazuresql"
+		},
+		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://b10-kv-name.vault.azure.net/"
+		},
+		"LS_DL_properties_typeProperties_url": {
+			"value": "https://b10datalakestorageact.dfs.core.windows.net/"
+		},
+		"LS_Github_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com/"
+		},
+		"LS_MysqlOnprem_properties_typeProperties_server": {
+			"value": "127.0.0.1"
+		},
+		"LS_MysqlOnprem_properties_typeProperties_database": {
+			"value": "b10_sql_practice"
+		},
+		"LS_MysqlOnprem_properties_typeProperties_username": {
+			"value": "root"
+		},
+		"TG_Event_5_PL_ProjectReady_properties_typeProperties_scope": {
+			"value": "/subscriptions/802ef90a-ec01-4f2c-9b48-b3d2b9c3814b/resourceGroups/B10-RG-PC/providers/Microsoft.Storage/storageAccounts/b10datalakestorageact"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
